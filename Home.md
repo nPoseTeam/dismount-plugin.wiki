@@ -10,7 +10,7 @@ Within the nPose system this plugin can be used in conjunction with a SET card t
 
 `SCHMO|1|[RNP] nPose Special_Default_Static pose|<1.965729, 2.043173, 0.778565>|<0.000000, 0.000000, 0.000000>|`
 
-* Make any adjustments to the position which will position the sitter where they will stand.   
+* Make any adjustments to the position which will position the sitter where they will stand and save them to the notecard.   
 * Add one more line to call the Dismount plugin.  Using a SATMSG will unsit this sitter only after they have changed poses.   
 
 `SATMSG|-221|1|%AVKEY%|1`
