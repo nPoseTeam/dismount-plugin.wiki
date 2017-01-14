@@ -4,8 +4,8 @@ _NOTE: There is no way a script can interupt the 'Stand' button on the viewer.  
 
 Within the nPose system this plugin can be used in conjunction with a SET card to move the seated Avatar to a 'safe' location and impose some appropriate animation before the plugin is called.  This allows the sitter to stand in a controlled way.
 
-**EXAMPLE:**   
-* Create a notecard named 'SET:Stand{1}'.   
+**EXAMPLE FOR A SINGLE SITTER BUILD:**   
+* Create a notecard named 'SET:Stand'.   
 * Inside the notecard add a line to move and impose an animation.   
 
 `SCHMO|1|[RNP] nPose Special_Default_Static pose|<1.965729, 2.043173, 0.778565>|<0.000000, 0.000000, 0.000000>|`
