@@ -12,4 +12,4 @@ Within the nPose system this plugin can be used in conjunction with a SET card t
 `SATMSG|-221|1|%AVKEY%|1`
 
 
-This is all there is to the Dismount plugin.
+Enjoy.
