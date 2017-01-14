@@ -7,9 +7,12 @@ Within the nPose system this plugin can be used in conjunction with a SET card t
 **EXAMPLE:**   
 Create a notecard named 'SET:Stand'.   
 Inside the notecard add a line to move and impose an animation.   
+
 `SCHMO|1|npose-storyteller|<0.70354, 0.68508, 0.80000>|<0.00001, 0.00000, -135.00040>|`
+
 Make any adjustments to the position which will position the sitter where they will stand.   
 Add one more line to call the Dismount plugin.  Using a SATMSG will unsit this sitter only after they have changed poses.   
+
 `SATMSG|-221|1|%AVKEY%|1`
 
 
