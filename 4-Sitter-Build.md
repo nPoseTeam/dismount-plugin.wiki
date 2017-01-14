@@ -1,6 +1,6 @@
 Within the nPose system this plugin can be used in conjunction with a SET card to move the seated Avatar to a 'safe' location and impose some appropriate animation before the plugin is called.  This allows the sitter to stand in a controlled way.
 
-**EXAMPLE FOR A SINGLE SITTER BUILD:**   
+**EXAMPLE FOR A FOUR SITTER BUILD:**   
 * Create a notecard named 'SET:Stand'.   
 * Inside the notecard add a lines to move and impose an animation for the menu user.   
 ```
@@ -18,4 +18,4 @@ SATMSG|-221|3|%AVKEY%|3
 SATMSG|-221|4|%AVKEY%|4
 ```
 
-This is all there is to the Dismount plugin.
+Enjoy.
