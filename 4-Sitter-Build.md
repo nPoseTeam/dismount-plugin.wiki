@@ -10,7 +10,7 @@ SCHMO|3|[RNP] nPose Special_Default_Static pose|<-0.434982, 1.974703, 0.830566>|
 SCHMO|4|[RNP] nPose Special_Default_Static pose|<0.694916, 1.987732, 0.803467>|<0.000000, 0.000000, 0.000000>|
 ```
 * Make any adjustments to the position which will position the sitter where they will stand and save them to the notecard.   
-* Add more lines to call the Dismount plugin.  Using a SATMSG will unsit this sitter only after they have changed poses.   
+* Add more lines to call the Dismount plugin.  Using a SATMSG will unsit this menu user only after they have changed poses.   
 ```
 SATMSG|-221|1|%AVKEY%|1
 SATMSG|-221|2|%AVKEY%|2
